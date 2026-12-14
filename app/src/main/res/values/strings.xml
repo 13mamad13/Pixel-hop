@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Pixel Hop</string>
+    <string name="title_tagline">RETRO 2D PLATFORMER</string>
+    <string name="action_play_world_1">PLAY WORLD 1-1</string>
+    <string name="action_play_world_2">PLAY WORLD 1-2</string>
+    <string name="action_design_guide">GAME BLUEPRINT</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_next_level">NEXT WORLD</string>
+    <string name="action_main_menu">TITLE SCREEN</string>
+    <string name="action_close">CLOSE</string>
+    <string name="hud_score_label">SCORE</string>
+    <string name="hud_coins_label">COINS</string>
+    <string name="hud_world_label">WORLD</string>
+    <string name="hud_lives_label">LIVES</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="status_game_over">GAME OVER</string>
+    <string name="status_stage_clear">STAGE CLEAR!</string>
+    <string name="status_all_clear">ALL WORLDS CLEAR!</string>
+    <string name="cd_move_left">Move Left</string>
+    <string name="cd_move_right">Move Right</string>
+    <string name="cd_jump">Jump</string>
+    <string name="cd_sprint_fire">Sprint or Throw Fireball</string>
+    <string name="cd_mute_toggle">Toggle Sound</string>
+    <string name="cd_pause">Pause Game</string>
+    <string name="cd_life_icon">Remaining Life</string>
+    <string name="label_controls_hint">Touch controls below or Arrow keys / WASD + Space on keyboard</string>
+    <string name="label_checkpoint_reached">CHECKPOINT!</string>
+    <string name="label_final_score">Final Score: %1$d</string>
+    <string name="label_best_score">Best Score: %1$d</string>
+    <string name="label_blueprint_title">Design &amp; Physics Blueprint</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Hop",
+  "description": "Retro 2D touchscreen platformer with tight jump physics, power-ups, enemies, and chiptune audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
